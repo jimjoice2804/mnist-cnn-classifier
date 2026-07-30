@@ -1,0 +1,37 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# env files
+frontend/.env.local
+backend/.env.local
+Docs
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.turbo/
+frontend/out/
+frontend/.vercel/
+
+# Backend
+backend/.venv/
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/.coverage
+backend/htmlcov/
+
+# Logs / temp
+*.log
+*.tmp
+*.swp
+
+# Optional generated model artifacts
+# backend/models/*.pth
+# backend/models/*.pt
+# backend/models/*.onnx
+
+AGENTS.md
